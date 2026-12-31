@@ -5,107 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Savannah Mitchell, Johns Hopkins mechanical engineering student. Selected projects in liquid propulsion, experimental materials research, and spacecraft instrumentation.">
   <title>Savannah Mitchell | Engineering Portfolio</title>
-  <style>
-    :root{--paper:#f7f6f2;--white:#fff;--ink:#172a39;--muted:#53636d;--line:#d9dcd7;--navy:#122633;--dark:#0c1e29;--blue:#226b82;--mint:#9ee1d1;--accent:#c77f44;--max:1120px;--radius:14px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}button,summary{font:inherit}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c77f44;outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}.skip{position:absolute;top:-100px;background:var(--white);color:var(--ink);padding:12px;z-index:20}.skip:focus{top:8px}.topbar{background:var(--dark);color:#fff;border-bottom:1px solid #ffffff20;position:sticky;top:0;z-index:10}.nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:24px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}.monogram{display:grid;place-items:center;width:38px;height:38px;border:1px solid #78adab;color:var(--mint);font-size:12px;letter-spacing:.06em;border-radius:5px}.navlinks{display:flex;align-items:center;gap:25px;list-style:none;margin:0;padding:0}.navlinks a{text-decoration:none;font-size:13px;font-weight:600;color:#ced9db;transition:color .15s}.navlinks a:hover,.navlinks a[aria-current="location"]{color:var(--mint)}.menu-toggle{display:none;border:1px solid #8fa9a9;background:transparent;color:white;border-radius:5px;padding:7px 12px;cursor:pointer}
-    .hero{background:linear-gradient(120deg,#142e3c 0%,#102632 75%);color:#fff;padding:90px 0 92px}.hero-layout{display:grid;grid-template-columns:1.45fr .75fr;align-items:center;gap:80px}.kicker{font-size:12px;font-weight:760;letter-spacing:.16em;text-transform:uppercase;color:var(--mint);margin:0 0 20px}.hero h1{font-size:clamp(48px,7vw,86px);line-height:1.02;letter-spacing:-.058em;margin:0 0 24px;font-weight:730}.hero .intro{font-size:clamp(17px,2vw,21px);line-height:1.65;max-width:620px;color:#d2dfe0;margin:0 0 31px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;justify-content:center;text-decoration:none;border:1px solid transparent;border-radius:6px;font-weight:700;font-size:14px;padding:12px 20px;transition:background .18s,transform .18s;min-height:48px}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--mint);color:#173b39}.btn-primary:hover{background:#c4f1e7}.btn-outline{border-color:#76999b;color:#fff}.btn-outline:hover{background:#ffffff10}.btn-dark{background:var(--navy);color:#fff}.btn-dark:hover{background:#264a5c}.focus-panel{border-left:1px solid #52716f;padding-left:32px}.focus-panel h2{font-size:13px;color:#b6c7c6;text-transform:uppercase;letter-spacing:.12em;margin:0 0 14px}.focus-panel ul{display:grid;gap:0;margin:0;padding:0;list-style:none}.focus-panel li{padding:18px 0;border-bottom:1px solid #79918f40;font-size:19px;font-weight:600;letter-spacing:-.02em}.focus-panel li:last-child{border-bottom:0}.focus-panel li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mint);margin:0 13px 3px 0}
-    section:not(.hero){padding:72px 0;border-bottom:1px solid var(--line)}.section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:30px}.section-heading h2{font-size:clamp(30px,4vw,45px);line-height:1.12;letter-spacing:-.045em;margin:0}.section-heading p{color:var(--muted);margin:0;max-width:440px;font-size:15px}.resume-panel{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);display:grid;grid-template-columns:1.1fr 1fr;gap:40px;padding:32px}.resume-panel h3{font-size:23px;line-height:1.2;letter-spacing:-.03em;margin:0 0 12px}.resume-panel p{color:var(--muted);margin:0 0 18px}.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.skills span{font-size:13px;font-weight:600;color:#2a515e;background:#edf3f1;border:1px solid #d7e5e1;padding:6px 11px;border-radius:5px}.resume-right{border-left:1px solid var(--line);padding-left:32px}.resume-status{font-size:14px;color:var(--muted)}.file-icon{width:35px;height:42px;border:1px solid #91a8ae;border-radius:5px;position:relative;background:linear-gradient(145deg,#fefefe,#edf3f2);margin-bottom:15px}.file-icon::before,.file-icon::after{content:"";position:absolute;left:8px;width:17px;height:2px;background:#587984;top:18px}.file-icon::after{top:25px;width:12px}
-    .projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}.project{border:1px solid var(--line);border-radius:var(--radius);background:var(--white);overflow:hidden}.project-head{padding:25px 25px 23px;background:#dcebe8;border-bottom:1px solid #c7d8d3;min-height:124px;display:flex;flex-direction:column;justify-content:center}.project-category{font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.11em;color:#3f5e63;margin:0 0 9px}.project h3{margin:0;font-size:26px;line-height:1.12;letter-spacing:-.035em}.project-body{padding:22px 25px 23px}.project-body>p{margin:0 0 18px;color:var(--muted);font-size:15px}.project details{border-top:1px solid var(--line);padding-top:13px}.project summary{cursor:pointer;font-size:14px;font-weight:700;color:#245c71;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px}.project summary::-webkit-details-marker{display:none}.project summary::after{content:"+";font-size:20px;line-height:1;font-weight:400}.project details[open] summary::after{content:"−"}.project details ul{padding-left:18px;color:var(--muted);font-size:14px;margin:10px 0 0}.project details li{margin:6px 0}.caption-edit{font-size:12px;color:#66757c;margin:25px 0 0}
-    .entries{background:#fff;border:1px solid var(--line);border-radius:var(--radius)}.entry{display:grid;grid-template-columns:minmax(180px,.55fr) 1.45fr;gap:30px;padding:26px 32px;align-items:start}.entry+.entry{border-top:1px solid var(--line)}.entry-meta{font-size:13px;color:var(--muted);font-weight:650}.entry h3{font-size:22px;line-height:1.3;letter-spacing:-.025em;margin:0 0 6px}.entry p{margin:0;color:var(--muted);font-size:15px}.placeholder{color:#5b6c74;font-style:italic}.footer{padding:34px 0;background:var(--dark);color:#c5d2d4}.footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer p{margin:0;font-size:14px}.footer a{color:var(--mint);font-size:14px;text-decoration:none}.footer a:hover{text-decoration:underline}[hidden]{display:none!important}
-    @media(max-width:900px){.wrap{width:calc(100% - 48px)}.hero-layout{gap:36px}.navlinks{gap:15px}.navlinks a{font-size:12px}.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.resume-panel{gap:25px}.resume-right{padding-left:25px}}
-    @media(max-width:700px){html{scroll-padding-top:80px}.wrap{width:calc(100% - 36px)}.nav{min-height:64px;flex-wrap:wrap;gap:0}.menu-toggle{display:block}.navlinks{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:7px 0 13px}.navlinks.open{display:flex}.navlinks a{display:block;padding:11px 0;font-size:15px}.hero{padding:62px 0}.hero-layout{grid-template-columns:1fr;gap:38px}.hero h1{font-size:clamp(46px,11vw,67px)}.focus-panel{border-left:none;border-top:1px solid #52716f;padding:22px 0 0}.focus-panel li{font-size:17px;padding:11px 0}section:not(.hero){padding:50px 0}.section-heading{flex-direction:column;align-items:flex-start;gap:9px;margin-bottom:23px}.resume-panel,.projects,.entry{grid-template-columns:1fr}.resume-panel,.entry{padding:24px;gap:20px}.resume-right{border-left:0;border-top:1px solid var(--line);padding:23px 0 0}.projects{gap:14px}.project-head{min-height:100px}.entry{gap:8px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
-
-    /* IMAGE CUSTOMIZATION: Upload the matching files in the repository's images folder.
-       Both background images are optional; the original colors work without them. */
-    .hero {
-      background-color:#102632;
-      background-image:linear-gradient(105deg,rgba(12,30,41,.96) 0%,rgba(12,30,41,.90) 43%,rgba(12,30,41,.76) 100%),url('images/hero.jpg');
-      background-size:cover;
-      background-position:center;
-    }
-    #education {
-      background-color:var(--paper);
-      background-image:linear-gradient(90deg,rgba(247,246,242,.96),rgba(247,246,242,.85)),url('images/campus.jpg');
-      background-size:cover;
-      background-position:center;
-    }
-    .headshot {width:118px;margin:0 0 22px;border:2px solid var(--mint);border-radius:10px;overflow:hidden}
-    .headshot img {display:block;width:100%;aspect-ratio:1;object-fit:cover}
-    .hero .subtitle {color:var(--mint);font-weight:650;font-size:15px;margin:0 0 18px}
-    .hero .intro {margin-bottom:22px}
-    .profile-copy {max-width:580px;font-size:15px;color:#d2dfe0;margin:0 0 26px}
-    .skills-group + .skills-group {margin-top:21px}
-    .skills-group h4 {margin:0 0 8px;font-size:14px;color:var(--muted)}
-    .skills {margin-top:0}
-    .experience {margin-top:28px}
-    .experience h3,.leadership h3.section-subtitle {font-size:22px;letter-spacing:-.03em;margin:0 0 15px}
-    .projects {grid-template-columns:1fr;gap:22px}
-    .project {display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch}
-    .project.has-photo {grid-template-columns:minmax(0, .84fr) minmax(0, 1.16fr)}
-    .project-copy {min-width:0}
-    .project-head {min-height:0;padding:26px 30px;background:none;border:0;justify-content:flex-start;display:block}
-    .project-category {font-size:12px;margin:0 0 8px;letter-spacing:.08em}
-    .project h3 {font-size:clamp(24px,3vw,32px);margin:0 0 6px;line-height:1.15}
-    .project-period {font-size:13px;color:var(--muted);margin:10px 0 0;font-weight:600}
-    .project-body {padding:0 30px 28px}
-    .project-body>p {font-size:16px;line-height:1.65;margin:0 0 16px;max-width:800px}
-    .project details {padding-top:15px}
-    .project details ul {font-size:15px;line-height:1.55;margin-top:13px}
-    .project details li {margin:8px 0}
-    .project details strong {color:var(--ink)}
-    .project-photo {margin:0;display:flex;flex-direction:column;justify-content:center;align-self:stretch;min-width:0;background:#e8eeec;border-right:1px solid var(--line);padding:16px}
-    .project-photo img {display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:7px;background:#f6f7f7}
-    .project-photo.contain img {object-fit:contain}
-    .project-photo figcaption {font-size:12px;line-height:1.45;padding:10px 3px 2px;color:#52636c}
-    .project-photo.extra {display:block;margin:20px 0 0;padding:12px;border:1px solid var(--line);border-radius:10px;background:#f0f3f2;max-width:620px}
-    .project-photo.extra img {aspect-ratio:16/10;object-fit:contain}
-    .project-status {display:inline-block;background:#e8f4ef;border:1px solid #cce1d9;border-radius:4px;padding:2px 8px;color:#285b4f;font-size:12px;font-weight:700;margin:8px 0 0}
-    .project.current-project {border-left:4px solid var(--blue)}
-    .leadership {margin-top:32px}
-    .entry .meta-detail {display:block;margin-top:5px;color:#718087;font-weight:500}
-    .footer-links {display:flex;gap:22px;flex-wrap:wrap}
-    @media(max-width:850px){.project.has-photo {grid-template-columns:1fr}.project-photo {border-right:0;border-bottom:1px solid var(--line);padding:14px}.project-photo img {aspect-ratio:16/10}.project-head {padding:22px 24px 17px}.project-body {padding:0 24px 24px}}
-    @media(max-width:700px){.hero {background-position:60% center}.hero .subtitle{font-size:14px}.headshot{width:92px;margin-bottom:16px}.project-head{padding:20px 20px 15px}.project-body{padding:0 20px 23px}.project-category{font-size:11px}.project-photo img{aspect-ratio:4/3}.footer-links{gap:15px}}
-  
-
-    /* Injector CAD gallery. The transparent WebP files are original user renders.
-       CSS crops only excess empty canvas in the displayed V1 thumbnails. */
-    .injector-details {margin-top:24px}
-    .injector-gallery {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:16px;margin-top:18px;align-items:stretch}
-    .injector-v1 {display:grid;grid-template-columns:1fr;gap:16px;min-width:0}
-    .cad-card {display:flex;flex-direction:column;margin:0;min-width:0;overflow:hidden;border:1px solid #d4dddf;border-radius:10px;background:#fafbf9}
-    .cad-stage {display:block;position:relative;aspect-ratio:16/10;overflow:hidden;background:radial-gradient(ellipse at center,#293e4e 0%,#172c38 58%,#0d202b 100%);isolation:isolate}
-    .cad-stage img {position:absolute;width:100%;height:100%;object-fit:contain;inset:0;display:block}
-    .cad-v1-section {aspect-ratio:4/3}
-    .cad-v1-section img,.cad-v1-exploded img {width:100%;height:auto;max-width:none;left:0;right:auto;top:50%;bottom:auto;object-fit:initial}
-    .cad-v1-section img {left:2.5%;transform:translateY(-55%)}
-    .cad-v1-exploded img {transform:translateY(-42.5%)}
-    .cad-stage:hover {box-shadow:inset 0 0 0 2px #9ee1d1}
-    .cad-card figcaption {display:flex;flex-direction:column;gap:3px;padding:13px 15px 15px;line-height:1.45}
-    .cad-card figcaption strong {font-size:14px;color:var(--ink)}
-    .cad-card figcaption span {font-size:13px;color:var(--muted)}
-    .cad-v2-card .cad-stage {flex:1;aspect-ratio:auto;min-height:360px}
-    .cad-v2-exploded img {padding:12px;object-fit:contain}
-    .gallery-note {font-size:12px;color:var(--muted);margin:15px 0 0}
-    @media(max-width:700px){
-      .injector-gallery {grid-template-columns:1fr;gap:12px}
-      .injector-v1 {gap:12px}
-      .cad-v2-card .cad-stage {aspect-ratio:3/4;min-height:0;flex:auto}
-    }
-
-
-    .analysis-heading {font-size:21px;line-height:1.3;letter-spacing:-.025em;margin:27px 0 13px;color:var(--ink)}
-    .analysis-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
-    .analysis-item {background:#f2f6f4;border:1px solid #dce5e1;border-radius:9px;padding:15px 17px}
-    .analysis-item h5 {font-size:15px;line-height:1.45;margin:0 0 5px;color:#23495a}
-    .analysis-item p {font-size:14px;line-height:1.55;margin:0;color:var(--muted)}
-    .project-body .analysis-note {font-size:13px;margin:13px 0 0;color:var(--muted)}
-    @media(max-width:700px){.analysis-grid{grid-template-columns:1fr}.analysis-heading{font-size:19px}}
-
-  </style>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
+<body data-page="home">
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar">
     <nav class="nav wrap" aria-label="Main navigation">
@@ -113,8 +16,8 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
       <ul class="navlinks" id="navlinks">
         <li><a href="#home" aria-current="location">Home</a></li>
-        <li><a href="#resume">Resume</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#awards">Awards</a></li>
       </ul>
@@ -139,6 +42,57 @@
           <h2>Areas of interest</h2>
           <ul><li>Aerospace &amp; space systems</li><li>Mechanical design</li><li>Engineering analysis</li><li>Fabrication</li><li>Liquid Propulsion design &amp; testing</li></ul>
         </aside>
+      </div>
+    </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="projects-title">Engineering projects</h2><p>Selected work in propulsion, mechanical design, applied research, and spacecraft instrumentation.</p></div>
+        <div class="project-previews">
+          <article class="project-preview" id="azure-sphinx">
+            <a class="preview-link" href="azure-sphinx.html" aria-label="View project: Azure Sphinx">
+              <div class="preview-image photo field"><img src="images/azure-field-integration.webp" alt="AstroJays team integrating Azure Sphinx in the field" width="1536" height="2048" loading="lazy"></div>
+              <div class="preview-copy">
+                <p class="project-category">AstroJays Rocketry · Liquid propulsion</p>
+                <h3>Azure Sphinx</h3>
+                <p class="preview-description">Designed and manufactured hardware for Johns Hopkins’ student-led liquid rocket, including the injector, sensor mounts, and static-fire test stand. Contributed to ground testing and the December 2026 flight.</p>
+                <span class="preview-action">View project <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+          <article class="project-preview" id="liquid-engine-injector">
+            <a class="preview-link" href="liquid-engine-injector.html" aria-label="View project: New Liquid-Engine Injector">
+              <div class="preview-image cad"><img src="images/pintle-v1-section.webp" alt="Sectional CAD rendering of the new liquid-engine injector" width="1582" height="2047" loading="lazy"></div>
+              <div class="preview-copy">
+                <p class="project-category">AstroJays Rocketry · In development</p>
+                <h3>New Liquid-Engine Injector</h3>
+                <p class="preview-description">Developing a pintle injector for a new liquid propulsion system, pairing iterative CAD design with fluid-flow, structural, and mechanical joint analysis.</p>
+                <span class="preview-action">View project <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+          <article class="project-preview" id="helix">
+            <a class="preview-link" href="helix.html" aria-label="View project: HELIX Laser Shock Optimization">
+              <div class="preview-image photo laser"><img src="images/helix-laser-processing.webp" alt="Flyer sample fixture inside laser-processing equipment" width="1536" height="2048" loading="lazy"></div>
+              <div class="preview-copy">
+                <p class="project-category">Hopkins Extreme Materials Institute · Research</p>
+                <h3>HELIX Laser Shock Optimization</h3>
+                <p class="preview-description">Led flyer-manufacturing efforts for high-throughput laser impact experiments, investigated laser-cut quality, and troubleshot CNN training data for automated circle detection.</p>
+                <span class="preview-action">View project <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+          <article class="project-preview" id="davinci">
+            <a class="preview-link" href="davinci.html" aria-label="View project: DAVINCI VfOx Oxygen Fugacity Sensor Mount">
+              <div class="preview-image render"><img src="images/davinci-final-assembly.png" alt="CAD rendering of the final assembled VfOx sensor mount concept" width="874" height="766" loading="lazy"></div>
+              <div class="preview-copy">
+                <p class="project-category">Spacecraft instrumentation · NASA DAVINCI student collaboration</p>
+                <h3>DAVINCI VfOx Sensor Mount</h3>
+                <p class="preview-description">Designed a lightweight mounting concept for a ceramic oxygen-fugacity sensor, balancing environmental requirements and mechanical integration. Selected as the best of four concepts at the final design review.</p>
+                <span class="preview-action">View project <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+        </div>
       </div>
     </section>
     <section id="resume" aria-labelledby="resume-title">
@@ -177,121 +131,6 @@
         </div>
       </div>
     </section>
-    <section id="projects" aria-labelledby="projects-title">
-      <div class="wrap">
-        <div class="section-heading"><h2 id="projects-title">Engineering projects</h2><p>Selected work in propulsion, mechanical design, applied research, and spacecraft instrumentation.</p></div>
-        <div class="projects">
-          <!-- PROJECT 1: photographs are optional. Save a project image as images/azure-sphinx.jpg. -->
-          <article class="project">
-            <figure class="project-photo optional-photo" hidden><img data-src="images/azure-sphinx.jpg" alt="Azure Sphinx project hardware or team photograph"><figcaption>Azure Sphinx · AstroJays Rocketry</figcaption></figure>
-            <div class="project-copy">
-              <div class="project-head"><p class="project-category">AstroJays Rocketry · Liquid propulsion</p><h3>Azure Sphinx</h3><p class="project-period">Aug 2025 – Present · 2026 Liquid Propulsion Lead</p></div>
-              <div class="project-body">
-                <p>Designed, manufactured, and integrated hardware for Johns Hopkins' student-led liquid bipropellant rocket, Azure Sphinx, based on HalfCat Rocketry's Mojave Sphinx. As liquid propulsion lead, I also designed the injector for Azure Sphinx.</p>
-                <details><summary>Technical contributions &amp; leadership</summary>
-                  <ul>
-                    <li><strong>Injector design:</strong> Designed the Azure Sphinx injector, considering manufacturability, mixing, and the engine's thermal design.</li>
-                    <li><strong>Mechanical design &amp; structural analysis:</strong> Co-designed and built a static-fire test stand in Onshape, evaluating axial, bending, and fastener loads with free-body diagrams and hand calculations.</li>
-                    <li><strong>Fabrication:</strong> Machined piston components, bulkheads, and other hardware using manual mills, lathes, drill presses, and waterjet equipment; gained experience with aluminum, steel, and carbon fiber.</li>
-                    <li><strong>Systems &amp; testing:</strong> Created piping and instrumentation diagrams and planned cold-flow testing; contributed to control-system logic and test documentation.</li>
-                    <li><strong>Modeling:</strong> Used MATLAB and engineering simulation tools to investigate engine performance and thermal design tradeoffs.</li>
-                    <li><strong>Leadership:</strong> Coordinate technical work across the liquid propulsion team, encourage constructive feedback, and draw on teammates' strengths to make better engineering decisions.</li>
-                  </ul>
-                  <!-- Optional approved injector CAD or hardware photo. -->
-                  <figure class="project-photo extra contain optional-photo" hidden><img data-src="images/azure-injector.jpg" alt="Approved image of the Azure Sphinx injector design"><figcaption>Azure Sphinx injector design.</figcaption></figure>
-                </details>
-              </div>
-            </div>
-          </article>
-          <!-- PROJECT 2: This is distinct from the Azure Sphinx injector. -->
-          <article class="project current-project">
-            <div class="project-copy">
-              <div class="project-head">
-                <p class="project-category">AstroJays Rocketry · Mechanical design</p>
-                <h3>New Liquid-Engine Injector</h3>
-                <p class="project-period">Current project · Liquid Propulsion Lead</p>
-                <span class="project-status">In development</span>
-              </div>
-              <div class="project-body">
-                <p>I am designing a pintle injector for AstroJays' new liquid propulsion system, building on my experience designing the injector for Azure Sphinx. I developed an Excel-based analytical model to evaluate fluid behavior and mechanical loading alongside the evolving CAD design.</p>
-                <h4 class="analysis-heading">Engineering analysis</h4>
-                <div class="analysis-grid">
-                  <div class="analysis-item"><h5>Fluid-flow modeling</h5><p>Compared alternative single-phase and two-phase flow-model predictions and examined assumptions about fluid properties and pressure losses.</p></div>
-                  <div class="analysis-item"><h5>Spray &amp; atomization</h5><p>Investigated predicted spray behavior, dimensionless flow characteristics, and sensitivity to temperature-dependent fluid properties.</p></div>
-                  <div class="analysis-item"><h5>Structural assessment</h5><p>Estimated pressure-induced forces and stresses, developing preliminary load and strength assessments for the injector assembly.</p></div>
-                  <div class="analysis-item"><h5>Fastened joints &amp; sealing</h5><p>Built preliminary calculations for joint stiffness, fastener tension, preload, remaining joint compression, and seal compression.</p></div>
-                </div>
-                <p class="analysis-note">Analytical modeling and CAD design are ongoing; the calculated results have not been presented as validated test performance.</p>
-                <details class="injector-details" open>
-                  <summary>CAD design evolution</summary>
-                  <div class="injector-gallery">
-                    <div class="injector-v1">
-                      <figure class="cad-card">
-                        <a class="cad-stage cad-v1-section" href="images/pintle-v1-section.webp" target="_blank" rel="noopener" aria-label="Open Version 1 assembled cross-section at full resolution">
-                          <img src="images/pintle-v1-section.webp" alt="Version 1 injector assembled cross-sectional CAD view" width="1582" height="2047" loading="lazy">
-                        </a>
-                        <figcaption><strong>V1 · Assembled cross-section</strong><span>Sectional view of the initial CAD assembly.</span></figcaption>
-                      </figure>
-                      <figure class="cad-card">
-                        <a class="cad-stage cad-v1-exploded" href="images/pintle-v1-exploded.webp" target="_blank" rel="noopener" aria-label="Open Version 1 exploded view at full resolution">
-                          <img src="images/pintle-v1-exploded.webp" alt="Version 1 injector exploded side-view CAD rendering" width="1582" height="2047" loading="lazy">
-                        </a>
-                        <figcaption><strong>V1 · Exploded view</strong><span>Separated components of the initial design.</span></figcaption>
-                      </figure>
-                    </div>
-                    <figure class="cad-card cad-v2-card">
-                      <a class="cad-stage cad-v2-exploded" href="images/pintle-v2-exploded.webp" target="_blank" rel="noopener" aria-label="Open Version 2 exploded section at full resolution">
-                        <img src="images/pintle-v2-exploded.webp" alt="Version 2 injector exploded cross-sectional CAD rendering" width="1582" height="2047" loading="lazy">
-                      </a>
-                      <figcaption><strong>V2 · Exploded cross-section</strong><span>Revised CAD assembly, shown in an exploded sectional view.</span></figcaption>
-                    </figure>
-                  </div>
-                  <p class="gallery-note">Select an image to open the original render. CAD design is in progress; manufacturing and test results are not yet presented.</p>
-                </details>
-              </div>
-            </div>
-          </article>
-          <!-- PROJECT 3: optional lab image. -->
-          <article class="project">
-            <figure class="project-photo optional-photo" hidden><img data-src="images/helix.jpg" alt="HELIX materials research equipment or an approved lab photograph"><figcaption>HELIX laser shock research · HEMI</figcaption></figure>
-            <div class="project-copy">
-              <div class="project-head"><p class="project-category">Hopkins Extreme Materials Institute · Ramesh Lab</p><h3>HELIX Laser Shock Optimization</h3><p class="project-period">Feb 2026 – Present · Undergraduate Research Assistant</p></div>
-              <div class="project-body">
-                <p>Led flyer-manufacturing efforts for high-throughput extreme laser impact experiments (HELIX) in the Artificial Intelligence for Materials Design Lab. Improved the production workflow through a combination of automation, experimental studies, and materials characterization.</p>
-                <details><summary>Technical contributions &amp; research methods</summary>
-                  <ul>
-                    <li><strong>Workflow optimization:</strong> Built an Excel dashboard to track flyer inventory and supply materials in real time, integrating it with an automated IGSN labeling system for experimental traceability.</li>
-                    <li><strong>Machine learning:</strong> Wrote Python programs to troubleshoot and retrain an EfficientNet-based CNN for automated detection of laser-cut circle centers across different aluminum thicknesses.</li>
-                    <li><strong>Experimental investigation:</strong> Manufactured flyers and investigated laser-cut quality on 50 µm and 100 µm aluminum, using optical profilometry to evaluate ridge heights and surface delamination.</li>
-                    <li><strong>Materials characterization:</strong> Prepared and polished impacted specimens and used scanning electron microscopy to study material damage, including potential spall.</li>
-                  </ul>
-                  <figure class="project-photo extra contain optional-photo" hidden><img data-src="images/helix-detail.jpg" alt="Approved research visualization, microscopy image, or HELIX data plot"><figcaption>HELIX experimental research and characterization.</figcaption></figure>
-                </details>
-              </div>
-            </div>
-          </article>
-          <!-- PROJECT 4: use a CAD rendering or approved project photo. -->
-          <article class="project">
-            <figure class="project-photo contain optional-photo" hidden><img data-src="images/davinci.jpg" alt="Approved CAD rendering of the DAVINCI oxygen sensor mount"><figcaption>Spacecraft instrumentation project · DAVINCI</figcaption></figure>
-            <div class="project-copy">
-              <div class="project-head"><p class="project-category">Johns Hopkins Applied Physics Laboratory · Space systems</p><h3>DAVINCI Oxygen Sensor Mount</h3><p class="project-period">Jan – May 2026 · Spacecraft Instrumentation Project</p></div>
-              <div class="project-body">
-                <p>Designed a mount in SolidWorks for the VfOx ceramic oxygen-fugacity sensor associated with NASA's DAVINCI mission. My design was selected as the best of four concepts after a PDR-style final review.</p>
-                <details><summary>Technical contributions &amp; design review</summary>
-                  <ul>
-                    <li><strong>Mechanical design:</strong> Developed a sensor mount with consideration for outgassing, material strength, manufacturing feasibility, and Level 3/4 requirements.</li>
-                    <li><strong>Requirements &amp; risk:</strong> Developed mount-specific requirements and risk matrices, refining the concept through three rounds of review.</li>
-                    <li><strong>Testing &amp; analysis:</strong> Participated in sensor building and testing and used MATLAB to analyze measured sensor data.</li>
-                    <li><strong>Outcome:</strong> Presented to a panel of NASA experts in a preliminary-design-review-style format; received feedback and was voted best design of four.</li>
-                  </ul>
-                  <figure class="project-photo extra contain optional-photo" hidden><img data-src="images/davinci-detail.jpg" alt="Approved sensor test setup, CAD detail, or design review image"><figcaption>Spacecraft instrumentation design and testing.</figcaption></figure>
-                </details>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
     <section id="education" aria-labelledby="education-title">
       <div class="wrap">
         <div class="section-heading"><h2 id="education-title">Education</h2></div>
@@ -324,30 +163,6 @@
       </div>
     </section>
   </main>
-  <footer class="footer"><div class="wrap"><p>© <span id="year">2026</span> Savannah Mitchell</p><div class="footer-links"><a href="https://www.linkedin.com/in/savannah-mitchell-7b7846295" target="_blank" rel="noopener">LinkedIn</a><a href="#home">Back to top ↑</a></div></div></footer>
-  <script>
-    const menu = document.querySelector('.menu-toggle');
-    const nav = document.getElementById('navlinks');
-    const links = [...nav.querySelectorAll('a')];
-    function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
-    menu.addEventListener('click',()=>{const isOpen=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(isOpen))});
-    links.forEach(link=>link.addEventListener('click',closeMenu));
-    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){closeMenu();menu.focus()}});
-    function markCurrent(){let current='home';for(const link of links){const section=document.querySelector(link.hash);if(section&&section.getBoundingClientRect().top<=120)current=section.id}if(window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-4)current='awards';for(const link of links){if(link.hash==='#'+current)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')}}
-    window.addEventListener('scroll',markCurrent,{passive:true});window.addEventListener('resize',markCurrent);markCurrent();
-    document.getElementById('year').textContent=String(new Date().getFullYear());
-    // Optional images: the figures stay hidden when no matching file has been uploaded.
-    document.querySelectorAll('.optional-photo img[data-src]').forEach(img=>{
-      const figure=img.closest('figure');
-      img.addEventListener('load',()=>{
-        figure.hidden=false;
-        if(figure.parentElement.classList.contains('project'))figure.parentElement.classList.add('has-photo');
-      });
-      img.addEventListener('error',()=>{figure.hidden=true;});
-      img.src=img.dataset.src;
-    });
-    // Only show the PDF link if the actual file is available on the HTTP website.
-    if(location.protocol==='https:'||location.protocol==='http:')fetch('resume.pdf',{method:'HEAD'}).then(response=>{if(response.ok&&(response.headers.get('content-type')||'').includes('application/pdf')){document.getElementById('resume-ready').hidden=false;document.getElementById('resume-missing').hidden=true}}).catch(()=>{});
-  </script>
+  <footer class="footer"><div class="wrap"><p>© <span id="year">2026</span> Savannah Mitchell</p><div class="footer-links"><a href="https://www.linkedin.com/in/savannah-mitchell-7b7846295" target="_blank" rel="noopener">LinkedIn</a><a href="#main">Back to top ↑</a></div></div></footer>
 </body>
 </html>

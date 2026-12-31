@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Led flyer-manufacturing efforts for high-throughput laser impact experiments, investigated laser-cut quality, and troubleshot CNN training data for automated circle detection.">
+  <title>HELIX Laser Shock Optimization | Savannah Mitchell</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body data-page="project">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html#home"><span class="monogram" aria-hidden="true">SM</span>Savannah Mitchell</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <ul class="navlinks" id="navlinks">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#projects" aria-current="location">Projects</a></li>
+        <li><a href="index.html#resume">Resume</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="index.html#awards">Awards</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="project-page wrap" aria-labelledby="project-title">
+    <nav class="project-breadcrumb" aria-label="Breadcrumb"><a href="index.html#projects"><span aria-hidden="true">←</span> All projects</a></nav>
+    <article class="project helix-project">
+            <div class="project-copy">
+              <div class="project-head"><p class="project-category">Hopkins Extreme Materials Institute · Ramesh Lab</p><h1 id="project-title">HELIX Laser Shock Optimization</h1><p class="project-period">Feb 2026 – Present · Undergraduate Research Assistant</p></div>
+              <div class="project-body">
+                <p>Led flyer-manufacturing efforts for high-throughput extreme laser impact experiments (HELIX) in the Artificial Intelligence for Materials Design Lab. Improved the production workflow through automation, experimental studies, materials characterization, and machine-learning data preparation.</p>
+                <details open><summary>Technical contributions &amp; research methods</summary>
+                  <ul>
+                    <li><strong>Workflow optimization:</strong> Built an Excel dashboard to track flyer inventory and supply materials in real time, integrating it with an automated IGSN labeling system for experimental traceability.</li>
+                    <li><strong>Machine learning:</strong> Developed and troubleshot Python workflows for the EfficientNet-based CNN used to identify centers of laser-cut circles.</li>
+                    <li><strong>Experimental investigation:</strong> Manufactured flyers and investigated laser-cut quality on 50 µm and 100 µm aluminum, using optical profilometry to evaluate ridge heights and surface delamination.</li>
+                    <li><strong>Materials characterization:</strong> Prepared and polished impacted specimens and used scanning electron microscopy to study material damage, including potential spall.</li>
+                  </ul>
+                  <figure class="project-photo extra contain optional-photo" hidden><img data-src="images/helix-detail.jpg" alt="Approved research visualization, microscopy image, or HELIX data plot"><figcaption>HELIX experimental research and characterization.</figcaption></figure>
+                </details>
+                <div class="helix-gallery helix-fabrication">
+                  <h2>Flyer fabrication &amp; experimental workflow</h2>
+                  <p>My flyer-making work involved preparing samples, laser patterning, and inspecting cut quality for high-throughput experiments. I investigated cut quality across aluminum flyer thicknesses and used optical profilometry to study ridge height and surface condition.</p>
+                  <div class="azure-grid">
+                    <figure class="azure-card">
+                      <a class="azure-stage helix-fabrication-stage" href="images/helix-lab-overview.webp" target="_blank" rel="noopener" aria-label="Open HELIX experimental facility at full resolution">
+                        <img src="images/helix-lab-overview.webp" alt="Research facility with conveyor-based sample handling and enclosed laboratory equipment" width="1536" height="2048" loading="lazy">
+                      </a>
+                      <figcaption><strong>HELIX experimental facility</strong><span>Laboratory enclosure, conveyor and equipment-control station supporting the experimental workflow.</span></figcaption>
+                    </figure>
+                    <figure class="azure-card">
+                      <a class="azure-stage helix-fabrication-stage" href="images/helix-sample-preparation.webp" target="_blank" rel="noopener" aria-label="Open Sample preparation at full resolution">
+                        <img src="images/helix-sample-preparation.webp" alt="Manual press with orange sample holders and a digital scale" width="1536" height="2048" loading="lazy">
+                      </a>
+                      <figcaption><strong>Sample preparation</strong><span>Manual press, sample fixtures and scale used in the flyer preparation workflow.</span></figcaption>
+                    </figure>
+                    <figure class="azure-card">
+                      <a class="azure-stage helix-fabrication-stage" href="images/helix-laser-processing.webp" target="_blank" rel="noopener" aria-label="Open Laser processing setup at full resolution">
+                        <img src="images/helix-laser-processing.webp" alt="Interior of laser-processing enclosure showing the sample stage and fixture" width="1536" height="2048" loading="lazy">
+                      </a>
+                      <figcaption><strong>Laser processing setup</strong><span>A mounted sample and positioning fixture inside the laser-processing equipment.</span></figcaption>
+                    </figure>
+                    <figure class="azure-card">
+                      <a class="azure-stage helix-fabrication-stage" href="images/helix-prepared-arrays.webp" target="_blank" rel="noopener" aria-label="Open Prepared flyer arrays at full resolution">
+                        <img src="images/helix-prepared-arrays.webp" alt="Batch of reflective metal samples patterned with grids of squares and circles" width="1536" height="2048" loading="lazy">
+                      </a>
+                      <figcaption><strong>Prepared flyer arrays</strong><span>Batch of patterned samples illustrating the scale of high-throughput flyer preparation.</span></figcaption>
+                    </figure>
+                    <figure class="azure-card">
+                      <a class="azure-stage helix-fabrication-stage" href="images/helix-cut-detail.webp" target="_blank" rel="noopener" aria-label="Open Flyer cut detail at full resolution">
+                        <img src="images/helix-cut-detail.webp" alt="Close-up of small segmented patterns on a brushed metal surface" width="1536" height="2048" loading="lazy">
+                      </a>
+                      <figcaption><strong>Flyer cut detail</strong><span>Close-up of patterned cuts and surface texture on a metal flyer sample.</span></figcaption>
+                    </figure>
+                    <figure class="azure-card">
+                      <a class="azure-stage helix-fabrication-stage" href="images/helix-cut-variation.webp" target="_blank" rel="noopener" aria-label="Open Cut appearance variation at full resolution">
+                        <img src="images/helix-cut-variation.webp" alt="Metal flyer sample with multiple patterned cut features of varying appearance" width="1536" height="2048" loading="lazy">
+                      </a>
+                      <figcaption><strong>Cut appearance variation</strong><span>Comparative close-up showing differences in cut appearance across multiple features.</span></figcaption>
+                    </figure>
+                  </div>
+                </div>
+                <h2 class="analysis-heading">Automated circle detection: data-pipeline troubleshooting</h2>
+                <p>The challenge was to make training data reliable for automated localization of laser-cut circles on metal flyer material. Video metadata incorrectly reported frame counts, preventing the training pipeline from reliably retrieving frames referenced by annotations. I diagnosed the mismatch, reconstructed affected AVI files from individual frames, and broadened the dataset to expose the CNN to varied imaging conditions.</p>
+                <div class="analysis-grid">
+                  <div class="analysis-item"><h3>Video integrity &amp; recovery</h3><p>Wrote Python checks using OpenCV, file metadata, SHA-256 checksums, and frame-read diagnostics. Exported affected videos as individual frames and repackaged them into AVI files to restore reliable frame access for training.</p></div>
+                  <div class="analysis-item"><h3>Manual annotation &amp; geometry</h3><p>Used an interactive OpenCV workflow to label circles frame by frame. Three selected points define the circle center and radius; the interface generates bounding boxes and exports annotations in Excel and COCO-style JSON, including no-circle entries.</p></div>
+                  <div class="analysis-item"><h3>Dataset diversity &amp; validation</h3><p>Experimented with different illumination conditions and metal materials, including aluminum and copper. Checked JSON frame counts, duplicate image IDs, missing references, and out-of-range frame IDs to identify mismatches between labels and video files.</p></div>
+                  <div class="analysis-item"><h3>Model training &amp; evaluation</h3><p>Worked with an EfficientNet-B0 backbone and segmentation and bounding-box heads in PyTorch. The training workflow uses image augmentation and tracks loss, precision, recall, and intersection over union (IoU).</p></div>
+                </div>
+                <div class="azure-outcome"><strong>2,031 decodable frames in the example scan</strong><span>One supplied aluminum scan includes changing illumination over approximately 68 seconds; this is the clip's frame count, not a claim about the number of training labels.</span></div>
+                <div class="helix-gallery">
+                  <h2>Representative training imagery</h2>
+                  <div class="azure-grid">
+                    <figure class="azure-card">
+                      <a class="azure-stage helix-frame-stage" href="images/helix-scan-01.jpg" target="_blank" rel="noopener" aria-label="Open Representative illumination at full resolution">
+                        <img src="images/helix-scan-01.jpg" alt="Aluminum scan frame with a visible circular outline and textured gold-lit background" width="960" height="960" loading="lazy">
+                      </a>
+                      <figcaption><strong>Representative illumination</strong><span>A visible laser-cut circle against the textured aluminum surface.</span></figcaption>
+                    </figure>
+                    <figure class="azure-card">
+                      <a class="azure-stage helix-frame-stage" href="images/helix-scan-02.jpg" target="_blank" rel="noopener" aria-label="Open Brighter illumination at full resolution">
+                        <img src="images/helix-scan-02.jpg" alt="Brightly illuminated aluminum scan frame with circular outline" width="960" height="960" loading="lazy">
+                      </a>
+                      <figcaption><strong>Brighter illumination</strong><span>Increased illumination changes contrast and the apparent surface texture.</span></figcaption>
+                    </figure>
+                    <figure class="azure-card">
+                      <a class="azure-stage helix-frame-stage" href="images/helix-scan-03.jpg" target="_blank" rel="noopener" aria-label="Open Lower-contrast example at full resolution">
+                        <img src="images/helix-scan-03.jpg" alt="Darker aluminum scan frame with subtle circular outline" width="960" height="960" loading="lazy">
+                      </a>
+                      <figcaption><strong>Lower-contrast example</strong><span>A faint circle is harder to distinguish from the surrounding surface.</span></figcaption>
+                    </figure>
+                  </div>
+                  <p class="gallery-note">Unannotated still frames from the same aluminum flyer scan. These show image variation, not model predictions or measured detection accuracy.</p>
+                </div>
+                <details class="helix-code">
+                  <summary>Example data-validation code</summary>
+                  <p class="code-caption">Excerpt from the supplied training script: checks that annotation references correspond to image IDs and that requested frame indices are within the video's reported range.</p>
+                  <pre><code>duplicate_ids = len(image_ids) != len(set(image_ids))
+missing_image_entries = sorted(
+    set(annotation_image_ids) - set(image_ids)
+)
+
+invalid_frame_ids = sorted(
+    image_id
+    for image_id in image_ids
+    if image_id &lt; 0 or image_id &gt;= reported_count
+)</code></pre>
+                </details>
+              </div>
+            </div>
+          </article>
+    <nav class="related-projects" aria-label="Other projects">
+      <h2>Explore other projects</h2>
+      <div class="related-grid">
+        <a class="related-link" href="azure-sphinx.html">Azure Sphinx <span aria-hidden="true">→</span></a>
+        <a class="related-link" href="liquid-engine-injector.html">New Liquid-Engine Injector <span aria-hidden="true">→</span></a>
+        <a class="related-link" href="davinci.html">DAVINCI VfOx Sensor Mount <span aria-hidden="true">→</span></a>
+      </div>
+      <a class="all-projects-link" href="index.html#projects">Back to all projects <span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+  <footer class="footer"><div class="wrap"><p>© <span id="year">2026</span> Savannah Mitchell</p><div class="footer-links"><a href="https://www.linkedin.com/in/savannah-mitchell-7b7846295" target="_blank" rel="noopener">LinkedIn</a><a href="#main">Back to top ↑</a></div></div></footer>
+</body>
+</html>
